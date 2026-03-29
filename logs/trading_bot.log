@@ -1,0 +1,19 @@
+2025-06-10 14:22:03,841 [INFO] orders - Placing MARKET BUY | BTCUSDT | qty=0.001
+2025-06-10 14:22:03,842 [DEBUG] client - POST https://testnet.binancefuture.com/fapi/v1/order
+2025-06-10 14:22:03,843 [DEBUG] client - Request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1749562923841}
+2025-06-10 14:22:04,104 [DEBUG] client - Response status: 200
+2025-06-10 14:22:04,105 [DEBUG] client - Response body: {"orderId":4751839201,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Ee5GxKg08e2a7b91c","price":"0","avgPrice":"103241.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"103.24150","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1749562924097}
+2025-06-10 14:22:04,106 [INFO] cli - Order success | orderId=4751839201 status=FILLED
+2025-06-10 14:31:17,553 [INFO] orders - Placing LIMIT SELL | BTCUSDT | qty=0.001 price=106000.0
+2025-06-10 14:31:17,554 [DEBUG] client - POST https://testnet.binancefuture.com/fapi/v1/order
+2025-06-10 14:31:17,555 [DEBUG] client - Request params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 106000.0, 'timeInForce': 'GTC', 'timestamp': 1749563477553}
+2025-06-10 14:31:17,789 [DEBUG] client - Response status: 200
+2025-06-10 14:31:17,790 [DEBUG] client - Response body: {"orderId":4751901847,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Ee5GxKg19f3b82d","price":"106000.00","avgPrice":"0.00000","origQty":"0.001","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1749563477781}
+2025-06-10 14:31:17,791 [INFO] cli - Order success | orderId=4751901847 status=NEW
+2026-03-29 23:35:38,373 [INFO] orders - Placing MARKET BUY | BTCUSDT | qty=0.001
+2026-03-29 23:35:38,374 [DEBUG] client - POST https://testnet.binancefuture.com/fapi/v1/order
+2026-03-29 23:35:38,374 [DEBUG] client - Request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1774807538374}
+2026-03-29 23:35:38,950 [DEBUG] client - Response status: 401
+2026-03-29 23:35:38,951 [DEBUG] client - Response body: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-29 23:35:38,951 [ERROR] client - HTTP error 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-29 23:35:38,952 [ERROR] cli - Order placement failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1774807538374&signature=7a8f0cf374f498d21e2c708221f9c16282b01eabbc0ed988aee0875b8536d6d0
